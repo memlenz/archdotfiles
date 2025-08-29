@@ -1,0 +1,7 @@
+[user]
+	name = ADEBI Châ-Fine Ayédoun
+	email = achafine@gmail.com
+[advice]
+	defaultBranchName = true
+[init]
+	defaultBranch = main
